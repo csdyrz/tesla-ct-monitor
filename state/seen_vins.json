@@ -30,7 +30,7 @@
    "price": 91490
   }
  },
- "consecutive_failures": 67,
+ "consecutive_failures": 80,
  "consecutive_notify_failures": 0,
- "last_failure_alert": "2026-11-30T12:40:24.173678+00:00"
+ "last_failure_alert": "2026-12-01T19:55:12.979030+00:00"
 }
