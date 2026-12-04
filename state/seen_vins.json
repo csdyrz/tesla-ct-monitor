@@ -1,20 +1,6 @@
 {
  "version": 1,
  "vins": {
-  "7G2C222_4cb8bc855772c7d7568bfd814472f965": {
-   "first_seen": "2026-09-01T00:51:11.479404+00:00",
-   "last_seen": "2026-09-01T01:09:52.242580+00:00",
-   "last_notified": "2026-09-01T00:51:11.479404+00:00",
-   "trim": "Cybertruck All-Wheel Drive",
-   "price": 90490
-  },
-  "7G2C222_71f9ee7bec1a81af3f679ae8fcee2413": {
-   "first_seen": "2026-09-01T23:25:20.947603+00:00",
-   "last_seen": "2026-09-01T23:45:17.780320+00:00",
-   "last_notified": "2026-09-01T23:25:20.947603+00:00",
-   "trim": "Premium All-Wheel Drive",
-   "price": 86990
-  },
   "7G2C234_34a66b5490ccecdef0dd3d032be1db8b": {
    "first_seen": "2026-09-14T02:09:56.071205+00:00",
    "last_seen": "2026-09-14T02:09:56.071205+00:00",
@@ -30,7 +16,7 @@
    "price": 91490
   }
  },
- "consecutive_failures": 107,
+ "consecutive_failures": 0,
  "consecutive_notify_failures": 0,
  "last_failure_alert": "2026-12-03T18:01:45.079850+00:00"
 }
