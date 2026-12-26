@@ -1,7 +1,7 @@
 {
  "version": 1,
  "vins": {},
- "consecutive_failures": 137,
+ "consecutive_failures": 150,
  "consecutive_notify_failures": 0,
  "last_failure_alert": "2026-12-25T14:52:06.830963+00:00"
 }
